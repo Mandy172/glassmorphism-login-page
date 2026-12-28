@@ -32,8 +32,6 @@ pnpm install
 pnpm dev
 ```
 
-The pinned Next.js version has a known security advisory. The first `pnpm dev` stops to say so, and running it again starts the app. Upgrade Next.js before reusing this.
-
 Then open [http://localhost:3000](http://localhost:3000).
 
 ## Project structure
@@ -62,6 +60,10 @@ lib/
 ## Note
 
 This is a front-end UI. The form submission is simulated, so no real authentication backend is connected yet. To add real accounts, hook the forms up to an auth provider such as Better Auth, Supabase, or Clerk.
+
+## License
+
+[MIT](LICENSE)
 
 ## Deploy
 
